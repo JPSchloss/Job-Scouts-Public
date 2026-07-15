@@ -1,0 +1,42 @@
+{
+  "auth": {
+    "mode": "claude-cli",
+    "apiKeyEnvVar": "ANTHROPIC_API_KEY"
+  },
+  "models": {
+    "primary": "claude-opus-4-8",
+    "cheap": "claude-haiku-4-5",
+    "mid": "claude-sonnet-5"
+  },
+  "search": {
+    "sources": ["greenhouse", "lever", "ashby", "websearch"],
+    "titleKeywords": [
+      "software engineer",
+      "backend engineer",
+      "full stack",
+      "platform engineer",
+      "data engineer"
+    ],
+    "maxCandidates": 60,
+    "shortlistSize": 10,
+    "minMatchScore": 0
+  },
+  "ats": {
+    "gateThreshold": 85,
+    "maxRevisePasses": 2,
+    "reviseBand": 8
+  },
+  "retention": {
+    "archiveClosed": true,
+    "pruneStaleScoutDays": 60,
+    "protectFloorStatus": "applied"
+  },
+  "tracking": {
+    "csv": true
+  },
+  "letter": {
+    "closing": "",
+    "name": "",
+    "title": ""
+  }
+}

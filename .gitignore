@@ -1,0 +1,41 @@
+# ─── Personal data & generated output — NEVER commit ───
+# Anchored to repo root (leading /) so committed samples like examples/profile/ are NOT matched.
+/profile/
+/output/
+/learning/
+/articles/
+/data/
+/config.json
+.env
+.env.*
+!.env.example
+/credentials/
+
+# Optional private overlay (if you have one) drops in here; never committed to the public repo.
+/private/
+
+# Internal planning notes (kept local, not part of the public repo).
+/PLAN.md
+/ARCHITECTURE.md
+/docs/DEVLOG.md
+
+# ─── Node / TypeScript ───
+node_modules
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# ─── Logs ───
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# ─── OS / editor ───
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
